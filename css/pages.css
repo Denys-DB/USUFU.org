@@ -7530,3 +7530,10 @@ html[lang="uk"] .lg-uk { display: inline; }
   text-align: center;
 }
 .news-archive-link { margin-top: 30px; text-align: center; }
+
+/* Links inside guide paragraphs (first used for links to news posts). */
+.guide-prose > p a {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
