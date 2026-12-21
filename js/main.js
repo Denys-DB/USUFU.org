@@ -491,15 +491,24 @@
       .catch(function () { /* search still works without news */ });
   }
 
-  // Reading in Ukrainian: news links lead to the Ukrainian pages, so the address
-  // people copy and share is the Ukrainian one.
-  function newsHref(href) {
-    if (!isUk || !/^news(-[a-z0-9-]+)?\.html$/.test(href) || /^news-uk[-.]/.test(href)) return href;
-    return href.replace(/^news/, "news-uk");
+  // Reading in Ukrainian: links to pages that have a separate Ukrainian address
+  // lead there, so the address people copy and share is the Ukrainian one.
+  // Keep PAIRED equal to TWINS in tools/site_meta.py (that script checks it).
+  const PAIRED = ["admissions", "scholarships", "visas", "campus-life", "parents", "faq"];
+
+  function localHref(href) {
+    const m = isUk && /^([a-z0-9-]+)\.html(#.*)?$/.exec(href || "");
+    if (!m) return href;
+    const hash = m[2] || "";
+    if (PAIRED.indexOf(m[1]) !== -1) return m[1] + "-uk.html" + hash;
+    if (/^news(-|$)/.test(m[1]) && !/^news-uk(-|$)/.test(m[1])) return m[1].replace(/^news/, "news-uk") + ".html" + hash;
+    return href;
   }
-  document.querySelectorAll('a[href^="news"]').forEach(function (a) {
-    a.setAttribute("href", newsHref(a.getAttribute("href")));
-  });
+  if (isUk) {
+    document.querySelectorAll('a[href*=".html"]').forEach(function (a) {
+      a.setAttribute("href", localHref(a.getAttribute("href")));
+    });
+  }
 
   // Article pages: the tab title and photo description follow the language.
   if (isUk) {
@@ -593,7 +602,7 @@
     searchResults.innerHTML = matches
       .map(function (entry) {
         return (
-          '<a class="search-result" role="option" href="' + newsHref(entry.url) + '">' +
+          '<a class="search-result" role="option" href="' + localHref(entry.url) + '">' +
           '<div class="sr-path">' + T(entry.path) + "</div>" +
           '<div class="sr-title">' + ((isUk && entry.titleUk) || T(entry.title)) + "</div>" +
           '<div class="sr-snippet">' + ((isUk && entry.textUk) || T(entry.text)) + "</div>" +
@@ -764,9 +773,9 @@
           const twin = document.querySelector('link[rel="alternate"][hreflang="' + next + '"]');
           i18n.setLang(next);
           sessionStorage.setItem(LANG_SPLASH_KEY, "1");
-          // News pages have one address per language: go to the same article
-          // in the other one. Every other page translates in place.
-          if (twin && next !== here) window.location.href = twin.getAttribute("href").split("/").pop();
+          // News, guides and the FAQ have one address per language: go to the
+          // same page in the other one. Every other page translates in place.
+          if (twin && next !== here) window.location.href = twin.getAttribute("href").split("/").pop() + window.location.hash;
           else window.location.reload();
         }, 700);
       });
