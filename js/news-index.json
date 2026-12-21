@@ -1,6 +1,14 @@
 [
  {
   "path": "News",
+  "title": "USCIS: no decision yet on Ukraine TPS, protection stays for now",
+  "titleUk": "USCIS: рішення щодо TPS для України ще немає, захист поки діє",
+  "text": "USCIS says Ukrainians with TPS keep protection and work authorization until DHS announces a decision. Sudan and Lebanon have already been terminated.",
+  "textUk": "USCIS повідомляє, що українці з TPS зберігають захист і дозвіл на роботу, доки Міністерство внутрішньої безпеки не оголосить рішення. Для Судану та Лівану TPS уже припинено.",
+  "url": "news-ukraine-tps-no-announcement-yet.html"
+ },
+ {
+  "path": "News",
   "title": "F-1 students keep “duration of status” after court ruling and Senate vote",
   "titleUk": "Студенти F-1 зберігають «duration of status» після рішення суду й голосування в Сенаті",
   "text": "A federal court cancelled the rule that would have capped student stays. A Senate vote in December did not change that, but an appeal is expected.",
