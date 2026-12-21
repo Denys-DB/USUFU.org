@@ -7466,7 +7466,7 @@ html[lang="uk"] .lg-uk { display: inline; }
 }
 .post-thumb .post-logo {
   position: absolute;
-  top: 54%;
+  top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
 }
@@ -7488,8 +7488,32 @@ html[lang="uk"] .lg-uk { display: inline; }
   max-height: 80px;
 }
 /* Our own seal is drawn in white, so its plate is navy. */
-.post-thumb .post-logo.is-own { padding: 10px; background: #1a2240; border-radius: 50%; }
-.post-featured .post-logo { top: 50%; }
+.post-thumb .post-logo.is-own {
+  width: 148px;
+  height: 148px;
+  padding: 0;
+  background: #1a2240;
+  border-radius: 50%;
+}
+/* The emblem in usufu-seal.png is 559 x 531 and sits low in its 640 x 619 canvas.
+   These numbers make it round, 84% of the circle and exactly centered. */
+.post-thumb .post-logo.is-own img {
+  position: absolute;
+  top: -1.33%;
+  left: 1.69%;
+  width: 96.17%;
+  height: 97.92%;
+  max-width: none;
+  object-fit: fill;
+}
+/* Cards: centered, and never tall enough to reach the category label. */
+.post-card .post-thumb { container-type: inline-size; }
+.post-card .post-logo:not(.is-wide):not(.is-own) img { height: clamp(44px, 56.25cqw - 126px, 84px); }
+.post-card .post-logo.is-wide img { max-height: clamp(36px, 56.25cqw - 132px, 80px); }
+.post-card .post-logo.is-own {
+  width: clamp(76px, 56.25cqw - 84px, 112px);
+  height: clamp(76px, 56.25cqw - 84px, 112px);
+}
 .post-featured .post-logo img { height: 124px; max-width: 200px; }
 .post-featured .post-logo.is-wide img { width: 230px; max-height: 110px; }
 .news-logo {
