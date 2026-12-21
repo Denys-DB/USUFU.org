@@ -491,6 +491,16 @@
       .catch(function () { /* search still works without news */ });
   }
 
+  // Reading in Ukrainian: news links lead to the Ukrainian pages, so the address
+  // people copy and share is the Ukrainian one.
+  function newsHref(href) {
+    if (!isUk || !/^news(-[a-z0-9-]+)?\.html$/.test(href) || /^news-uk[-.]/.test(href)) return href;
+    return href.replace(/^news/, "news-uk");
+  }
+  document.querySelectorAll('a[href^="news"]').forEach(function (a) {
+    a.setAttribute("href", newsHref(a.getAttribute("href")));
+  });
+
   // Article pages: the tab title and photo description follow the language.
   if (isUk) {
     const ukHead = document.querySelector(".news-hero h1 .lg-uk");
@@ -583,7 +593,7 @@
     searchResults.innerHTML = matches
       .map(function (entry) {
         return (
-          '<a class="search-result" role="option" href="' + entry.url + '">' +
+          '<a class="search-result" role="option" href="' + newsHref(entry.url) + '">' +
           '<div class="sr-path">' + T(entry.path) + "</div>" +
           '<div class="sr-title">' + ((isUk && entry.titleUk) || T(entry.title)) + "</div>" +
           '<div class="sr-snippet">' + ((isUk && entry.textUk) || T(entry.text)) + "</div>" +
@@ -749,9 +759,15 @@
           });
         });
         setTimeout(function () {
-          i18n.setLang(i18n.lang() === "uk" ? "en" : "uk");
+          const next = i18n.lang() === "uk" ? "en" : "uk";
+          const here = document.documentElement.getAttribute("data-page-lang") === "uk" ? "uk" : "en";
+          const twin = document.querySelector('link[rel="alternate"][hreflang="' + next + '"]');
+          i18n.setLang(next);
           sessionStorage.setItem(LANG_SPLASH_KEY, "1");
-          window.location.reload();
+          // News pages have one address per language: go to the same article
+          // in the other one. Every other page translates in place.
+          if (twin && next !== here) window.location.href = twin.getAttribute("href").split("/").pop();
+          else window.location.reload();
         }, 700);
       });
     });

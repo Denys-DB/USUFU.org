@@ -2724,7 +2724,15 @@ window.USUFU_I18N = (function () {
   /* ------------------------------------------------------------------
      Engine
      ------------------------------------------------------------------ */
+  // News articles have a separate Ukrainian page (<html data-page-lang="uk">),
+  // so people can find it by searching in Ukrainian. Such a page is always
+  // Ukrainian. A visitor who has not chosen a language yet keeps Ukrainian for
+  // the rest of the site; an explicit choice made earlier is left alone.
+  const pageLang = document.documentElement.getAttribute("data-page-lang");
+  if (pageLang === "uk" && !localStorage.getItem(LANG_KEY)) localStorage.setItem(LANG_KEY, "uk");
+
   function lang() {
+    if (pageLang === "uk") return "uk";
     return localStorage.getItem(LANG_KEY) === "uk" ? "uk" : "en";
   }
 
