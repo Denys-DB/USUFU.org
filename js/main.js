@@ -365,7 +365,7 @@
      5. Listing controller: category filters + pagination
         Used by the news page (filters + pagination) and the materials
         page (filters only). With a filter active, all matches show at
-        once; with "all", the grid pages in threes.
+        once; with "all", the grid pages in nines.
      ------------------------------------------------------------------ */
   const listingFilters = document.getElementById("news-filters") || document.getElementById("dl-filters");
 
@@ -375,7 +375,7 @@
     const grid = document.getElementById("post-grid");
     const pagination = document.querySelector(".pagination");
     const gridCards = grid ? Array.prototype.slice.call(grid.children) : [];
-    const PAGE_SIZE = 3;
+    const PAGE_SIZE = 9;
 
     let filter = "all";
     let page = 0;
@@ -472,7 +472,31 @@
         overlay itself is built here so the markup isn't duplicated
         across pages. The index comes from js/search-data.js.
      ------------------------------------------------------------------ */
-  const searchIndex = window.USUFU_SEARCH_INDEX || [];
+  let searchIndex = window.USUFU_SEARCH_INDEX || [];
+  // News posts live in their own file, fetched the first time search opens.
+  // Inside search-data.js, one daily post would re-stamp that file's hash on
+  // every page of the site.
+  let newsRequested = false;
+  const isUk = !!(window.USUFU_I18N && window.USUFU_I18N.lang() === "uk");
+
+  function loadNewsIndex() {
+    if (newsRequested || !window.fetch) return;
+    newsRequested = true;
+    fetch("js/news-index.json")
+      .then(function (res) { return res.ok ? res.json() : []; })
+      .then(function (list) {
+        searchIndex = searchIndex.concat(list);
+        if (searchInput && searchInput.value) renderResults(searchInput.value);
+      })
+      .catch(function () { /* search still works without news */ });
+  }
+
+  // Article pages: the tab title and photo description follow the language.
+  if (isUk) {
+    const ukHead = document.querySelector(".news-hero h1 .lg-uk");
+    if (ukHead) document.title = ukHead.textContent + " — " + document.title.split(" — ").pop();
+    document.querySelectorAll("img[data-alt-uk]").forEach(function (img) { img.alt = img.dataset.altUk; });
+  }
   const searchTriggers = document.querySelectorAll(".search-open");
   let searchOverlay = null;
   let searchInput = null;
@@ -513,10 +537,11 @@
     // dictionary translations (and optional per-entry `uk` keywords).
     // Anything added to the i18n dictionary becomes searchable in
     // Ukrainian automatically — no second index to maintain.
-    const title = (entry.title + " " + T(entry.title)).toLowerCase();
+    const title = (entry.title + " " + (entry.titleUk || T(entry.title))).toLowerCase();
     const haystack = (
       entry.title + " " + entry.text + " " + entry.path + " " + (entry.keywords || "") + " " +
-      T(entry.title) + " " + T(entry.text) + " " + T(entry.path) + " " + (entry.uk || "")
+      T(entry.title) + " " + T(entry.text) + " " + T(entry.path) + " " + (entry.uk || "") + " " +
+      (entry.titleUk || "") + " " + (entry.textUk || "")
     ).toLowerCase();
     let score = 0;
     for (const word of words) {
@@ -560,8 +585,8 @@
         return (
           '<a class="search-result" role="option" href="' + entry.url + '">' +
           '<div class="sr-path">' + T(entry.path) + "</div>" +
-          '<div class="sr-title">' + T(entry.title) + "</div>" +
-          '<div class="sr-snippet">' + T(entry.text) + "</div>" +
+          '<div class="sr-title">' + ((isUk && entry.titleUk) || T(entry.title)) + "</div>" +
+          '<div class="sr-snippet">' + ((isUk && entry.textUk) || T(entry.text)) + "</div>" +
           "</a>"
         );
       })
@@ -580,6 +605,7 @@
 
   function openSearch() {
     if (!searchOverlay) buildSearchOverlay();
+    loadNewsIndex();
     searchOverlay.classList.add("is-open");
     searchInput.value = "";
     renderResults("");
