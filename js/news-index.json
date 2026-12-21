@@ -1,6 +1,14 @@
 [
  {
   "path": "News",
+  "title": "CSS Profile is offline until about January 15, 2027",
+  "titleUk": "CSS Profile не працюватиме приблизно до 15 січня 2027 року",
+  "text": "College Board took the CSS Profile financial aid form offline after a security incident. It expects to reopen it on January 15, 2027, with fees waived.",
+  "textUk": "College Board вимкнула форму фінансової допомоги CSS Profile після інциденту безпеки. Її відновлення очікують 15 січня 2027 року, збори скасують.",
+  "url": "news-css-profile-reopens-january-15.html"
+ },
+ {
+  "path": "News",
   "title": "USCIS: no decision yet on Ukraine TPS, protection stays for now",
   "titleUk": "USCIS: рішення щодо TPS для України ще немає, захист поки діє",
   "text": "USCIS says Ukrainians with TPS keep protection and work authorization until DHS announces a decision. Sudan and Lebanon have already been terminated.",
