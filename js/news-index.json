@@ -1,6 +1,14 @@
 [
  {
   "path": "News",
+  "title": "Two senators propose to write OPT work rights into federal law",
+  "titleUk": "Двоє сенаторів пропонують закріпити OPT у федеральному законі",
+  "text": "A new Senate bill would put Optional Practical Training into law. It is only a proposal, and nothing changes for F-1 students now.",
+  "textUk": "Новий законопроєкт у Сенаті закріпив би Optional Practical Training у законі. Це лише пропозиція, і для студентів F-1 зараз нічого не змінюється.",
+  "url": "news-senate-bill-opt-keep-innovators.html"
+ },
+ {
+  "path": "News",
   "title": "CSS Profile is offline until about January 15, 2027",
   "titleUk": "CSS Profile не працюватиме приблизно до 15 січня 2027 року",
   "text": "College Board took the CSS Profile financial aid form offline after a security incident. It expects to reopen it on January 15, 2027, with fees waived.",
