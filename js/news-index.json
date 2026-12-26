@@ -1,6 +1,14 @@
 [
  {
   "path": "News",
+  "title": "KSE Foundation opens new Talents for Ukraine grants, about $5,000 each",
+  "titleUk": "KSE Foundation відкрила нові гранти Talents for Ukraine, у середньому 5000 доларів",
+  "text": "The KSE Foundation is taking applications for grants that go to people, not projects. The average award is about $5,000 and the stage budget is $1 million.",
+  "textUk": "KSE Foundation приймає заявки на гранти, які отримують люди, а не проєкти. Середня сума становить близько 5000 доларів, бюджет етапу дорівнює 1 мільйону доларів.",
+  "url": "news-kse-talents-for-ukraine-grants-open.html"
+ },
+ {
+  "path": "News",
   "title": "New visa vetting order: State Department expects longer processing",
   "titleUk": "Новий указ про перевірку візових заявників: Держдеп очікує довшого розгляду",
   "text": "An executive order signed on December 9, 2026 tells consular officers to weigh applicants’ views and conduct. It covers F-1 and J-1 visas too.",
