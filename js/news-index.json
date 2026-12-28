@@ -1,6 +1,14 @@
 [
  {
   "path": "News",
+  "title": "Regular Decision closes January 4 and 5 at Duke, Penn and Stanford",
+  "titleUk": "Прийом заявок Regular Decision закінчується 4 і 5 січня в Duke, Penn і Stanford",
+  "text": "Duke closes Regular Decision on January 4, Penn and Stanford on January 5. For the SAT on March 6, registration closes on February 19.",
+  "textUk": "Duke приймає Regular Decision до 4 січня, Penn і Stanford до 5 січня. Для SAT 6 березня реєстрація закривається 19 лютого.",
+  "url": "news-regular-decision-january-sat-march-6.html"
+ },
+ {
+  "path": "News",
   "title": "KSE Foundation opens new Talents for Ukraine grants, about $5,000 each",
   "titleUk": "KSE Foundation відкрила нові гранти Talents for Ukraine, у середньому 5000 доларів",
   "text": "The KSE Foundation is taking applications for grants that go to people, not projects. The average award is about $5,000 and the stage budget is $1 million.",
