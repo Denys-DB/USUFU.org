@@ -301,18 +301,28 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://usufu.org/news-uk-ukrainians-sue-over-reparole-delays.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://usufu.org/news-uk-visa-vetting-order-longer-processing.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usufu.org/news-uk.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usufu.org/news-ukraine-tps-no-announcement-yet.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usufu.org/news-ukrainians-sue-over-reparole-delays.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -322,7 +332,7 @@
   </url>
   <url>
     <loc>https://usufu.org/news.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
