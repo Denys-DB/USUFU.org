@@ -84,7 +84,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/styles.css?v=b190b478" />
-  <link rel="stylesheet" href="css/pages.css?v=2e00d141" />
+  <link rel="stylesheet" href="css/pages.css?v=430da50a" />
   <noscript><style>.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body id="top">
@@ -172,15 +172,16 @@
           <span>Materials</span>
         </nav>
         <h1 class="page-title">Materials worth<br />keeping</h1>
-        <p class="page-sub">Practice tests, essay guides, checklists and templates — everything worth downloading before you apply.</p>
+        <p class="page-sub">Templates, official practice tests and other materials, and what we are still making.</p>
       </div>
     </section>
 
-    <!-- ===== Downloads =====
-         Filter chips show/hide cards by data-category (js/main.js).
+    <!-- ===== Resources =====
+         Three groups: ours and released, other organizations' pages, and
+         coming soon. Filter chips show/hide cards by data-category and hide a
+         group with no match (js/main.js).
          Only our own files are hosted (the brag sheet, in assets/downloads/).
-         SAT practice links out to College Board, whose tests are
-         copyrighted. The rest are dashed "coming soon" slots. -->
+         Other organizations' material is linked, never re-hosted. -->
     <section class="downloads-section">
       <div class="container">
 
@@ -192,93 +193,210 @@
           <button class="chip" type="button" data-filter="templates">Templates</button>
         </div>
 
-        <h2 class="visually-hidden">Downloads</h2>
-        <div class="dl-grid">
-          <article class="dl-card reveal" data-category="test-prep">
-            <div class="dl-head">
-              <img class="dl-thumb dl-thumb--icon" src="assets/img/satprep/app-icon.png" alt="" width="216" height="216" loading="lazy" decoding="async" />
-              <span class="dl-kind">Test Prep · Desktop app · Coming soon</span>
-            </div>
-            <h3>USUFU Prep</h3>
-            <p>Our own app, still in testing. It turns a College Board question bank export into a practice test that behaves like Bluebook — timed, graded, offline, free. See what it does and ask to be told when it is out.</p>
-            <div class="dl-foot">
-              <span class="dl-meta">Not released yet</span>
-              <a class="dl-btn" href="prep.html" aria-label="See the USUFU Prep app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            </div>
-          </article>
-          <article class="dl-card reveal" data-category="test-prep">
-            <div class="dl-head">
-              <div class="dl-thumb tint-a" role="img" aria-label="Image placeholder"></div>
-              <span class="dl-kind">Test Prep · Official source</span>
-            </div>
-            <h3>Official SAT Practice Tests</h3>
-            <p>Full-length official SAT practice tests — including the nonadaptive paper versions — are free from College Board. We link you straight to the source rather than re-hosting their copyrighted tests.</p>
-            <div class="dl-foot">
-              <span class="dl-meta">collegeboard.org</span>
-              <a class="dl-btn" href="https://satsuite.collegeboard.org/sat/practice-preparation/practice-tests" target="_blank" rel="noopener" aria-label="Get official SAT practice tests from College Board (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            </div>
-          </article>
-          <article class="dl-card reveal" data-category="templates">
-            <div class="dl-head">
-              <div class="dl-thumb tint-a" role="img" aria-label="Image placeholder"></div>
+        <section class="dl-group" aria-labelledby="dl-ready">
+          <div class="dl-group-head reveal">
+            <h2 class="hub-group-title" id="dl-ready">Available now from USUFU</h2>
+            <p class="hub-group-sub">Made by us and ready to use.</p>
+          </div>
+          <div class="dl-grid">
+            <article class="dl-card reveal" data-category="templates">
+              <img class="dl-logo dl-logo--seal" src="assets/img/usufu-seal.png" alt="" width="640" height="619" loading="lazy" decoding="async" />
               <span class="dl-kind">Templates · Document</span>
-            </div>
-            <h3>Student Brag Sheet</h3>
-            <p>A short form to give the teacher who writes your recommendation letter, in English and Ukrainian.</p>
-            <div class="dl-foot">
-              <span class="dl-meta">Word and PDF</span>
-              <a class="dl-btn" href="brag-sheet.html" aria-label="Get the student brag sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            </div>
-          </article>
-          <article class="dl-card is-soon reveal" data-category="applications">
-            <div class="dl-head">
-              <div class="dl-thumb tint-b" role="img" aria-label="Image placeholder"></div>
+              <h3>Student Brag Sheet</h3>
+              <p>A short form to give the teacher who writes your recommendation letter, in English and Ukrainian.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">Word and PDF</span>
+                <a class="dl-btn" href="brag-sheet.html" aria-label="Get the student brag sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="dl-group" aria-labelledby="dl-others">
+          <div class="dl-group-head reveal">
+            <h2 class="hub-group-title" id="dl-others">From other organizations</h2>
+            <p class="hub-group-sub">Official pages we link to; we do not host their material. Logos belong to their owners, and USUFU is not affiliated with or endorsed by these organizations.</p>
+          </div>
+          <div class="dl-grid">
+            <article class="dl-card reveal" data-category="test-prep">
+              <img class="dl-logo" src="assets/img/news/logos/satsuite-collegeboard-org.png" alt="" width="500" height="316" loading="lazy" decoding="async" />
+              <span class="dl-kind">Test Prep · Official source</span>
+              <h3>Official SAT Practice Tests</h3>
+              <p>Full-length official SAT practice tests — including the nonadaptive paper versions — are free from College Board. We link you straight to the source rather than re-hosting their copyrighted tests.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">satsuite.collegeboard.org</span>
+                <a class="dl-btn" href="https://satsuite.collegeboard.org/sat/practice-preparation/practice-tests" target="_blank" rel="noopener" aria-label="Open Official SAT Practice Tests (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="test-prep">
+              <img class="dl-logo" src="assets/img/news/logos/satsuite-collegeboard-org.png" alt="" width="500" height="316" loading="lazy" decoding="async" />
+              <span class="dl-kind">Test Prep · Official source</span>
+              <h3>Bluebook Testing App</h3>
+              <p>College Board’s own testing app, where you can take full-length digital SAT practice tests.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">bluebook.collegeboard.org</span>
+                <a class="dl-btn" href="https://bluebook.collegeboard.org/students/download-bluebook" target="_blank" rel="noopener" aria-label="Open Bluebook Testing App (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="test-prep">
+              <img class="dl-logo" src="assets/img/logos/khanacademy.png" alt="" width="500" height="82" loading="lazy" decoding="async" />
+              <span class="dl-kind">Test Prep · Free course</span>
+              <h3>Khan Academy SAT Prep</h3>
+              <p>Free SAT lessons and practice questions, made by Khan Academy in partnership with College Board.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">khanacademy.org</span>
+                <a class="dl-btn" href="https://www.khanacademy.org/sat" target="_blank" rel="noopener" aria-label="Open Khan Academy SAT Prep (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="test-prep">
+              <img class="dl-logo" src="assets/img/news/logos/act-org.png" alt="" width="500" height="130" loading="lazy" decoding="async" />
+              <span class="dl-kind">Test Prep · Official source</span>
+              <h3>ACT Test Prep</h3>
+              <p>ACT’s own study resources for the ACT test.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">act.org</span>
+                <a class="dl-btn" href="https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html" target="_blank" rel="noopener" aria-label="Open ACT Test Prep (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="test-prep">
+              <img class="dl-logo" src="assets/img/news/logos/apstudents-collegeboard-org.png" alt="" width="500" height="317" loading="lazy" decoding="async" />
+              <span class="dl-kind">Test Prep · Official source</span>
+              <h3>AP Courses and Exams</h3>
+              <p>College Board’s student site for Advanced Placement: what each course covers and how its exam works.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">apstudents.collegeboard.org</span>
+                <a class="dl-btn" href="https://apstudents.collegeboard.org/" target="_blank" rel="noopener" aria-label="Open AP Courses and Exams (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="test-prep">
+              <img class="dl-logo" src="assets/img/news/logos/ets-org.png" alt="" width="500" height="213" loading="lazy" decoding="async" />
+              <span class="dl-kind">Test Prep · Official source</span>
+              <h3>TOEFL iBT Preparation</h3>
+              <p>Preparation material from ETS, the organization that makes the TOEFL.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">ets.org</span>
+                <a class="dl-btn" href="https://www.ets.org/toefl/test-takers/ibt/prepare.html" target="_blank" rel="noopener" aria-label="Open TOEFL iBT Preparation (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="test-prep">
+              <img class="dl-logo" src="assets/img/news/logos/ielts-org.png" alt="" width="500" height="189" loading="lazy" decoding="async" />
+              <span class="dl-kind">Test Prep · Official source</span>
+              <h3>IELTS Preparation</h3>
+              <p>Preparation resources and practice tests from IELTS.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">ielts.org</span>
+                <a class="dl-btn" href="https://ielts.org/take-a-test/preparation-resources" target="_blank" rel="noopener" aria-label="Open IELTS Preparation (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="test-prep">
+              <img class="dl-logo" src="assets/img/logos/duolingo-english-test.svg" alt="" width="255" height="39" loading="lazy" decoding="async" />
+              <span class="dl-kind">Test Prep · Official source</span>
+              <h3>Duolingo English Test</h3>
+              <p>An English test you take online at home. Check that your universities accept it.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">englishtest.duolingo.com</span>
+                <a class="dl-btn" href="https://englishtest.duolingo.com/applicants" target="_blank" rel="noopener" aria-label="Open Duolingo English Test (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="applications">
+              <img class="dl-logo" src="assets/img/news/logos/commonapp-org.png" alt="" width="500" height="129" loading="lazy" decoding="async" />
+              <span class="dl-kind">Applications · Official source</span>
+              <h3>Common App Guide</h3>
+              <p>The application guide for first-year students, from the platform many US colleges use.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">commonapp.org</span>
+                <a class="dl-btn" href="https://www.commonapp.org/apply/first-year-students" target="_blank" rel="noopener" aria-label="Open Common App Guide (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="applications">
+              <img class="dl-logo dl-logo--eduusa" src="assets/img/logos/educationusa.png" alt="" width="850" height="170" loading="lazy" decoding="async" />
+              <span class="dl-kind">Applications · Official source</span>
+              <h3>EducationUSA</h3>
+              <p>The US Department of State’s network of advising on study in the United States.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">educationusa.state.gov</span>
+                <a class="dl-btn" href="https://educationusa.state.gov/" target="_blank" rel="noopener" aria-label="Open EducationUSA (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="visas">
+              <img class="dl-logo" src="assets/img/news/logos/state-gov.png" alt="" width="500" height="501" loading="lazy" decoding="async" />
+              <span class="dl-kind">Visas · Official source</span>
+              <h3>US Student Visa</h3>
+              <p>The State Department’s own page on F and M student visas and how to apply for one.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">travel.state.gov</span>
+                <a class="dl-btn" href="https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html" target="_blank" rel="noopener" aria-label="Open US Student Visa (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card reveal" data-category="visas">
+              <img class="dl-logo" src="assets/img/logos/study-in-the-states.svg" alt="" width="215" height="18" loading="lazy" decoding="async" />
+              <span class="dl-kind">Visas · Official source</span>
+              <h3>Study in the States</h3>
+              <p>The Department of Homeland Security’s guide for students on F and M visas.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">studyinthestates.dhs.gov</span>
+                <a class="dl-btn" href="https://studyinthestates.dhs.gov/students" target="_blank" rel="noopener" aria-label="Open Study in the States (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="dl-group" aria-labelledby="dl-soon">
+          <div class="dl-group-head reveal">
+            <h2 class="hub-group-title" id="dl-soon">Coming soon</h2>
+            <p class="hub-group-sub">Things we are still working on.</p>
+          </div>
+          <div class="dl-grid">
+            <article class="dl-card is-soon reveal" data-category="test-prep">
+              <img class="dl-logo dl-logo--icon" src="assets/img/satprep/app-icon.png" alt="" width="216" height="216" loading="lazy" decoding="async" />
+              <span class="dl-kind">Test Prep · Desktop app</span>
+              <h3>USUFU Prep</h3>
+              <p>Our own app, still in testing. It turns a College Board question bank export into a practice test that behaves like Bluebook — timed, graded, offline, free. See what it does and ask to be told when it is out.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">Not released yet</span>
+                <a class="dl-btn" href="prep.html" aria-label="See the USUFU Prep app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+            </article>
+            <article class="dl-card is-soon reveal" data-category="applications">
+              <img class="dl-logo dl-logo--seal" src="assets/img/usufu-seal.png" alt="" width="640" height="619" loading="lazy" decoding="async" />
               <span class="dl-kind">Applications · Guide</span>
-            </div>
-            <h3>College Essay Tips</h3>
-            <p>A practical guide to personal statements that get read to the last line.</p>
-            <div class="dl-foot">
-              <span class="dl-meta">Coming soon</span>
-              <span class="dl-btn" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 19.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-            </div>
-          </article>
-          <article class="dl-card is-soon reveal" data-category="visas">
-            <div class="dl-head">
-              <div class="dl-thumb tint-c" role="img" aria-label="Image placeholder"></div>
+              <h3>College Essay Tips</h3>
+              <p>A practical guide to personal statements that get read to the last line.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">Coming soon</span>
+                <span class="dl-btn" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 19.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              </div>
+            </article>
+            <article class="dl-card is-soon reveal" data-category="visas">
+              <img class="dl-logo dl-logo--seal" src="assets/img/usufu-seal.png" alt="" width="640" height="619" loading="lazy" decoding="async" />
               <span class="dl-kind">Visas · Checklist</span>
-            </div>
-            <h3>F-1 Visa Process Checklist</h3>
-            <p>Every document and step for the F-1 visa, in the order you actually need them.</p>
-            <div class="dl-foot">
-              <span class="dl-meta">Coming soon</span>
-              <span class="dl-btn" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 19.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-            </div>
-          </article>
-          <article class="dl-card is-soon reveal" data-category="templates">
-            <div class="dl-head">
-              <div class="dl-thumb tint-d" role="img" aria-label="Image placeholder"></div>
+              <h3>F-1 Visa Process Checklist</h3>
+              <p>Every document and step for the F-1 visa, in the order you actually need them.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">Coming soon</span>
+                <span class="dl-btn" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 19.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              </div>
+            </article>
+            <article class="dl-card is-soon reveal" data-category="templates">
+              <img class="dl-logo dl-logo--seal" src="assets/img/usufu-seal.png" alt="" width="640" height="619" loading="lazy" decoding="async" />
               <span class="dl-kind">Templates · Spreadsheet</span>
-            </div>
-            <h3>Scholarship Tracker</h3>
-            <p>Every deadline, award and essay prompt, tracked in a single sheet.</p>
-            <div class="dl-foot">
-              <span class="dl-meta">Coming soon</span>
-              <span class="dl-btn" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 19.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-            </div>
-          </article>
-          <article class="dl-card is-soon reveal" data-category="test-prep">
-            <div class="dl-head">
-              <div class="dl-thumb tint-b" role="img" aria-label="Image placeholder"></div>
+              <h3>Scholarship Tracker</h3>
+              <p>Every deadline, award and essay prompt, tracked in a single sheet.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">Coming soon</span>
+                <span class="dl-btn" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 19.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              </div>
+            </article>
+            <article class="dl-card is-soon reveal" data-category="test-prep">
+              <img class="dl-logo dl-logo--seal" src="assets/img/usufu-seal.png" alt="" width="640" height="619" loading="lazy" decoding="async" />
               <span class="dl-kind">Test Prep · Vocabulary</span>
-            </div>
-            <h3>TOEFL Word Pack</h3>
-            <p>The academic vocabulary that keeps showing up on test day.</p>
-            <div class="dl-foot">
-              <span class="dl-meta">Coming soon</span>
-              <span class="dl-btn" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 19.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-            </div>
-          </article>
-        </div>
+              <h3>TOEFL Word Pack</h3>
+              <p>The academic vocabulary that keeps showing up on test day.</p>
+              <div class="dl-foot">
+                <span class="dl-meta">Coming soon</span>
+                <span class="dl-btn" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 19.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              </div>
+            </article>
+          </div>
+        </section>
 
       </div>
     </section>
@@ -364,9 +482,9 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=acb9a726"></script>
+  <script src="js/i18n.js?v=591988a9"></script>
   <script src="js/search-data.js?v=65c3e3ce"></script>
-  <script src="js/tools.js?v=99aee80c"></script>
-  <script src="js/main.js?v=0a82b2ad"></script>
+  <script src="js/tools.js?v=fac8a89b"></script>
+  <script src="js/main.js?v=09c4f6c1"></script>
 </body>
 </html>

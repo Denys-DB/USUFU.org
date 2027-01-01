@@ -778,14 +778,17 @@
         const rect = spine.getBoundingClientRect();
         // draw down to just below the middle of the viewport
         const target = window.innerHeight * 0.62 - rect.top;
-        const progress = Math.min(1, Math.max(0, target / rect.height));
+        // The end of the page always counts as finished, however tall the screen.
+        const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        const progress = atEnd ? 1 : Math.min(1, Math.max(0, target / rect.height));
 
-        const curve = spine.querySelector(".curve-fill");
-        if (curve) {
-          // curved variant: the path has pathLength="1", so the
-          // dash offset IS the remaining fraction
-          curve.style.strokeDashoffset = String(1 - progress);
-          return;
+        // curved variant: uncover the path from the top. The clip is in the
+        // SVG's own units, so it stays right however far the curve is stretched
+        // (a dash pattern does not, with vector-effect: non-scaling-stroke).
+        const reveal = spine.querySelector(".curve-svg clipPath rect");
+        if (reveal) {
+          // 5 units above the start and below the end, for the round line caps
+          reveal.setAttribute("height", progress ? progress * 1400 + (progress === 1 ? 10 : 5) : 0);
         }
 
         const fillEl = spine.querySelector(".spine-fill");

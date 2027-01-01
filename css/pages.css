@@ -1210,27 +1210,52 @@
   box-shadow: 0 24px 44px -30px rgba(15, 21, 42, 0.45);
 }
 
-/* Small picture tile next to the label row — swap the tint for an
-   <img> later, same footprint */
-.dl-head {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 6px;
+/* One group per kind of resource */
+.dl-group + .dl-group {
+  margin-top: 56px;
 }
 
-.dl-thumb {
-  width: 54px;
-  height: 54px;
-  flex-shrink: 0;
-  border-radius: 14px;
+.dl-group-head {
+  margin-bottom: 20px;
 }
-/* An <img> thumb, for the one card that has a real picture rather than a tint.
-   The base img rule already sets height:auto, so the height is restated here —
-   a square is the whole point of the slot. */
-.dl-thumb--icon {
-  height: 54px;
+
+/* Logos share one row height; each keeps its own proportions */
+.dl-logo {
+  align-self: flex-start;
+  width: auto;
+  height: 40px;
+  max-width: 180px;
+  margin-bottom: 8px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.dl-logo--seal,
+.dl-logo--icon {
+  height: 48px;
+}
+
+.dl-logo--icon {
+  border-radius: 12px;
+}
+
+/* Our seal is drawn in white, so it sits on a navy disc */
+.dl-logo--seal {
+  width: 48px;
+  padding: 2px;
+  border-radius: 50%;
+  background: var(--navy);
+}
+
+/* The source file leads with a flag and a department seal; show the mark only */
+.dl-logo--eduusa {
+  width: 96px;
   object-fit: cover;
+  object-position: right center;
+}
+
+.dl-card.is-soon .dl-logo {
+  opacity: 0.55;
 }
 
 .dl-kind {
@@ -1302,7 +1327,7 @@
   background: rgba(255, 255, 255, 0.55);
 }
 
-.dl-card.is-soon .dl-btn {
+.dl-card.is-soon span.dl-btn {
   background: rgba(15, 21, 42, 0.1);
   color: var(--grey-faint);
   pointer-events: none;
@@ -2810,8 +2835,11 @@
 
 .curve-fill {
   stroke: var(--navy);
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
+}
+
+/* The straight fill is only for the phone layout, where the curve is hidden */
+.spine--curved .spine-fill {
+  display: none;
 }
 
 .spine--curved .spine-item {
@@ -3016,7 +3044,8 @@
     display: none;
   }
 
-  .spine--curved::before {
+  .spine--curved::before,
+  .spine--curved .spine-fill {
     display: block;
   }
 

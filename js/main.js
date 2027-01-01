@@ -415,6 +415,13 @@
         post.style.display = match ? "" : "none";
       });
 
+      // materials page: drop a group's heading when none of its cards match
+      document.querySelectorAll(".dl-group").forEach(function (group) {
+        group.hidden = !Array.prototype.some.call(group.querySelectorAll("[data-category]"), function (card) {
+          return card.style.display !== "none";
+        });
+      });
+
       if (!grid || !pagination) return;
 
       if (filter !== "all") {
