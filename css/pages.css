@@ -2858,6 +2858,23 @@
   color: var(--grey-text);
 }
 
+/* Download boxes on brag-sheet.html */
+.sheet-prose ol { margin: 0 0 16px; padding-left: 22px; color: var(--grey-text); }
+.sheet-prose li { margin-bottom: 8px; }
+.sheet-prose p a { text-decoration: underline; }
+.sheet-files { display: grid; gap: 16px; }
+.sheet-file {
+  padding: 28px 32px;
+  background: var(--beige-dim);
+  border: 1px solid var(--grey-line);
+  border-radius: var(--radius-card);
+}
+.prose .sheet-file h2 { margin: 0 0 6px; padding: 0; border: 0; }
+.sheet-file p { margin-bottom: 18px; }
+.sheet-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.sheet-pdf { border: 1px solid var(--ink); color: var(--ink); }
+.sheet-pdf:hover { background: var(--ink); color: var(--beige); }
+
 .prose p.legal-updated {
   margin-top: -6px;
   font-size: 0.9rem;

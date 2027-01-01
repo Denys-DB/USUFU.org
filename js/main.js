@@ -494,7 +494,7 @@
   // Reading in Ukrainian: links to pages that have a separate Ukrainian address
   // lead there, so the address people copy and share is the Ukrainian one.
   // Keep PAIRED equal to TWINS in tools/site_meta.py (that script checks it).
-  const PAIRED = ["admissions", "scholarships", "visas", "campus-life", "parents", "faq"];
+  const PAIRED = ["admissions", "scholarships", "visas", "campus-life", "parents", "faq", "brag-sheet"];
 
   function localHref(href) {
     const m = isUk && /^([a-z0-9-]+)\.html(#.*)?$/.exec(href || "");
